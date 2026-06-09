@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 環境
+.env
+.venv/
+venv/
+env/
+*.conda
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# データ（大容量ファイルは Git 管理外）
+data/raw/*.csv
+data/processed/*.db
+data/processed/*.parquet
+*.h5
+*.pkl
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# 面试材料包（不推送）
+reports/interview_pack/
+
+# 数据生成脚本
+data/generate_data.py
+
+# 临时文件
+*.db-journal
